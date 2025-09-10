@@ -1,0 +1,15 @@
+# Node dependencies (if any)
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Arduino compiled files
+*.bin
+*.elf
+*.hex
+*.log
+
+# Environment files
+.env
